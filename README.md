@@ -19,6 +19,7 @@
 | [1137-n-th-tribonacci-number](https://github.com/YushBytes/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YushBytes/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1688-count-of-matches-in-tournament](https://github.com/YushBytes/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
+| [2413-smallest-even-multiple](https://github.com/YushBytes/LeetCode/tree/master/2413-smallest-even-multiple) |
 | [3870-count-commas-in-range](https://github.com/YushBytes/LeetCode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/YushBytes/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 ## String
@@ -208,4 +209,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/YushBytes/LeetCode/tree/master/0014-longest-common-prefix) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/YushBytes/LeetCode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
