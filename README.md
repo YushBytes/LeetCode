@@ -38,6 +38,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/YushBytes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/YushBytes/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/YushBytes/LeetCode/tree/master/0709-to-lower-case) |
+| [2325-decode-the-message](https://github.com/YushBytes/LeetCode/tree/master/2325-decode-the-message) |
 ## Array
 |  |
 | ------- |
@@ -139,6 +140,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/YushBytes/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/YushBytes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YushBytes/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2325-decode-the-message](https://github.com/YushBytes/LeetCode/tree/master/2325-decode-the-message) |
 ## Sorting
 |  |
 | ------- |
