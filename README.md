@@ -34,6 +34,7 @@
 | [0290-word-pattern](https://github.com/YushBytes/LeetCode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/YushBytes/LeetCode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/YushBytes/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0409-longest-palindrome](https://github.com/YushBytes/LeetCode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/YushBytes/LeetCode/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/YushBytes/LeetCode/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/YushBytes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
@@ -142,6 +143,7 @@
 | [0290-word-pattern](https://github.com/YushBytes/LeetCode/tree/master/0290-word-pattern) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/YushBytes/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/YushBytes/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0409-longest-palindrome](https://github.com/YushBytes/LeetCode/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/YushBytes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YushBytes/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2325-decode-the-message](https://github.com/YushBytes/LeetCode/tree/master/2325-decode-the-message) |
@@ -244,4 +246,8 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/YushBytes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+## Greedy
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/YushBytes/LeetCode/tree/master/0409-longest-palindrome) |
 <!---LeetCode Topics End-->
