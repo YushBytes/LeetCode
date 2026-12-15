@@ -43,6 +43,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/YushBytes/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/YushBytes/LeetCode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/YushBytes/LeetCode/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/YushBytes/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1768-merge-strings-alternately](https://github.com/YushBytes/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2325-decode-the-message](https://github.com/YushBytes/LeetCode/tree/master/2325-decode-the-message) |
 ## Array
@@ -256,4 +257,8 @@
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/YushBytes/LeetCode/tree/master/0409-longest-palindrome) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/YushBytes/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
