@@ -70,6 +70,7 @@
 | [0414-third-maximum-number](https://github.com/YushBytes/LeetCode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/YushBytes/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/YushBytes/LeetCode/tree/master/0724-find-pivot-index) |
+| [0867-transpose-matrix](https://github.com/YushBytes/LeetCode/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/YushBytes/LeetCode/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/YushBytes/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YushBytes/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -135,6 +136,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/YushBytes/LeetCode/tree/master/0412-fizz-buzz) |
+| [0867-transpose-matrix](https://github.com/YushBytes/LeetCode/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/YushBytes/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/YushBytes/LeetCode/tree/master/1920-build-array-from-permutation) |
 ## Hash Table
@@ -261,4 +263,8 @@
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/YushBytes/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/YushBytes/LeetCode/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
