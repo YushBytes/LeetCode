@@ -45,6 +45,7 @@
 | [0709-to-lower-case](https://github.com/YushBytes/LeetCode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/YushBytes/LeetCode/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/YushBytes/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1678-goal-parser-interpretation](https://github.com/YushBytes/LeetCode/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/YushBytes/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2325-decode-the-message](https://github.com/YushBytes/LeetCode/tree/master/2325-decode-the-message) |
 ## Array
