@@ -78,6 +78,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YushBytes/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/YushBytes/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/YushBytes/LeetCode/tree/master/1920-build-array-from-permutation) |
+| [2206-divide-array-into-equal-pairs](https://github.com/YushBytes/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/YushBytes/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
 |  |
@@ -109,6 +110,7 @@
 | [0268-missing-number](https://github.com/YushBytes/LeetCode/tree/master/0268-missing-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/YushBytes/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YushBytes/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2206-divide-array-into-equal-pairs](https://github.com/YushBytes/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -156,6 +158,7 @@
 | [0409-longest-palindrome](https://github.com/YushBytes/LeetCode/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/YushBytes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YushBytes/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2206-divide-array-into-equal-pairs](https://github.com/YushBytes/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2325-decode-the-message](https://github.com/YushBytes/LeetCode/tree/master/2325-decode-the-message) |
 ## Sorting
 |  |
@@ -200,6 +203,7 @@
 | [0169-majority-element](https://github.com/YushBytes/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/YushBytes/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/YushBytes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [2206-divide-array-into-equal-pairs](https://github.com/YushBytes/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
