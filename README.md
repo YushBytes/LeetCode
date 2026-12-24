@@ -79,6 +79,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/YushBytes/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YushBytes/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/YushBytes/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/YushBytes/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/YushBytes/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [2206-divide-array-into-equal-pairs](https://github.com/YushBytes/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/YushBytes/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -278,4 +279,5 @@
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/YushBytes/LeetCode/tree/master/0867-transpose-matrix) |
+| [1672-richest-customer-wealth](https://github.com/YushBytes/LeetCode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
