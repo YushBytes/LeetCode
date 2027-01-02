@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/YushBytes/LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/YushBytes/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/YushBytes/LeetCode/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/YushBytes/LeetCode/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/YushBytes/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/YushBytes/LeetCode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/YushBytes/LeetCode/tree/master/0509-fibonacci-number) |
@@ -97,6 +98,7 @@
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/YushBytes/LeetCode/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/YushBytes/LeetCode/tree/master/0877-stone-game) |
 ## Recursion
 |  |
@@ -288,4 +290,20 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/YushBytes/LeetCode/tree/master/0020-valid-parentheses) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/YushBytes/LeetCode/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/YushBytes/LeetCode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/YushBytes/LeetCode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/YushBytes/LeetCode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
